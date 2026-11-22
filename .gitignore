@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local config and data (never commit keys or recordings)
+.env
+*.db
+*.sqlite3
+recordings/
+*.wav
+*.mp3
+*.m4a
+
+# Frontend (later stages)
+node_modules/
+dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
