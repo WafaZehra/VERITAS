@@ -13,7 +13,7 @@ Built one stage at a time. Each stage is a milestone with its own tests.
 
 - [x] **Stage 1**: repo setup, CI, ID helpers, evidence quote checker
 - [x] **Stage 2**: typed, versioned data model and transcript builder
-- [ ] Stage 3: storage (database)
+- [x] Stage 3: storage (database)
 - [ ] Stage 4: audio to transcript
 - [ ] Stage 5: extraction and meeting notes
 - [ ] Stage 6: minimal viewer and end-to-end demo (halfway build)
