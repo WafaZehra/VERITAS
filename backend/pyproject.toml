@@ -11,6 +11,7 @@ requires-python = ">=3.11"
 dependencies = [
     "pydantic>=2.6",  # Stage 2: typed, validated domain models
     "sqlalchemy>=2.0",  # Stage 3: database storage
+    "httpx>=0.27",  # Stage 4: calls the hosted speech-to-text API
 ]
 
 [project.optional-dependencies]
