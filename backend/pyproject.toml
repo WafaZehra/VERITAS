@@ -12,6 +12,9 @@ dependencies = [
     "pydantic>=2.6",  # Stage 2: typed, validated domain models
     "sqlalchemy>=2.0",  # Stage 3: database storage
     "httpx>=0.27",  # Stage 4: calls the hosted speech-to-text API
+    "fastapi>=0.110",  # Stage 6: HTTP API for the frontend
+    "uvicorn>=0.29",  # Stage 6: runs the API
+    "python-multipart>=0.0.9",  # Stage 6: audio file uploads
 ]
 
 [project.optional-dependencies]
