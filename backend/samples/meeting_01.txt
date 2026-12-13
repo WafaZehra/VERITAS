@@ -1,0 +1,24 @@
+Sara: Thanks everyone for joining. This is our kickoff for the clinic appointment app. Omar, can you start with what the front desk struggles with today?
+Omar: Sure. Right now patients phone us to book, and our receptionist writes it in a paper diary. We get double bookings almost every week.
+Sara: So the main goal is to stop double bookings?
+Omar: Yes, that is the top priority. Two patients must never be able to book the same doctor at the same time.
+Dr. Hina: From the doctor side, I need to see my own schedule for the day on my phone. I don't need to see other doctors' schedules.
+Sara: Understood. Patients should be able to book online, I assume?
+Omar: Yes. A patient picks a doctor, picks a free slot, and confirms. They should get an SMS reminder the day before.
+Dr. Hina: The reminder is important, we lose a lot of time to no-shows.
+Sara: Should patients be able to cancel online as well?
+Omar: Yes, up to two hours before the appointment. After that they have to phone the clinic.
+Dr. Hina: The system also needs to be fast. Nobody should wait around while it loads.
+Sara: Can we put a number on fast? For example, pages load in under three seconds?
+Omar: Let's say three seconds on a normal mobile connection, yes.
+Sara: What about patient records? Do we store medical history?
+Omar: No, not in the first version. Only name, phone number and the appointment. But all patient data must stay inside Pakistan, our lawyer insists on that.
+Dr. Hina: And the receptionist must be able to override a booking, for emergencies.
+Sara: Is the interface for the receptionist in English or Urdu?
+Omar: Hmm, we have not decided. Maybe both, maybe just English.
+Sara: Okay, we will list that as an open question. Anything about payments?
+Omar: Payment can wait. In version one patients pay at the clinic.
+Dr. Hina: I would like the app to be easy to use for older patients.
+Sara: Noted, we will come back to what easy means in practice. Omar, can you send us last month's booking numbers?
+Omar: I will send them to you by Wednesday.
+Sara: Great. I will draft the first requirements and share them next week. Thank you both.
